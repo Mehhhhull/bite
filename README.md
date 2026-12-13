@@ -43,6 +43,20 @@ Video Zomato revolutionizes food ordering by replacing static images with engagi
 - **Multer** - File upload handling
 - **CORS** - Cross-origin resource sharing
 
+## 🧭 Backend Development Roadmap
+
+The following improvements are planned; they are not all implemented yet. Work through them in order:
+
+1. [ ] **Request validation** - Validate and normalize request bodies, parameters, and query strings with shared schemas.
+2. [ ] **Consistent error handling** - Add centralized error middleware and a predictable API error response format.
+3. [ ] **Pagination** - Add limit/cursor-based pagination to collection endpoints, especially the food feed and saved foods.
+4. [ ] **Upload limits** - Restrict video size and accepted file types, return clear upload errors, and avoid unbounded in-memory uploads.
+5. [ ] **API tests** - Add automated tests for authentication, authorization, food operations, pagination, and upload validation.
+6. [ ] **Rate limiting** - Protect authentication and write endpoints from excessive requests.
+7. [ ] **Structured logging** - Add request-aware logs and useful error context without logging secrets or sensitive data.
+8. [ ] **API documentation** - Document routes, validation rules, authentication requirements, and response formats with OpenAPI.
+9. [ ] **CI/CD** - Run backend tests and checks on pull requests, then automate deployment after checks pass.
+
 ### Frontend
 - **React 19.2.0** - UI library
 - **React Router DOM** - Client-side routing
@@ -226,7 +240,7 @@ npm start
 - **JWT Authentication**: Secure token-based authentication
 - **Password Hashing**: bcrypt with salt rounds
 - **CORS Configuration**: Controlled cross-origin requests
-- **Input Validation**: Server-side validation
+- **Input Validation**: Request-schema validation is planned; see the backend development roadmap
 - **HTTP-Only Cookies**: Secure token storage
 - **Environment Variables**: Sensitive data protection
 
